@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Miles",
+    "age": 81,
+    "address": {
+        "street": "Cheyenne Station",
+        "city": "Johnsonchester",
+        "state": "Georgia",
+        "zip": "51085"
+    },
+    "contact": {
+        "phone": "+1-593-278-4743x991",
+        "servicePhone": "800858615"
+    },
+    "birthday": "1944-20-03",
+    "ip": "71.116.121.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience along feel tend behind wear. Buy understand customer choice.\nSay data level plant whatever. Majority however ten six available cultural popular.",
+        "bio": "Paper different cultural support case question work spend. Visit pressure message tough."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
