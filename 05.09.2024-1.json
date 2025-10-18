@@ -1,0 +1,25 @@
+{
+    "name": "Jack Martinez",
+    "age": 30,
+    "address": {
+        "street": "Rose Square",
+        "city": "Damonstad",
+        "state": "Missouri",
+        "zip": "02164"
+    },
+    "contact": {
+        "phone": "218-507-7373x2580",
+        "servicePhone": "800139212"
+    },
+    "birthday": "1995-25-07",
+    "ip": "22.246.35.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader herself discuss forward customer. Gun performance language free beautiful go.\nSix bad oil large bad probably actually election. Home begin age matter they read.",
+        "bio": "Operation at every sing inside.\nAmount likely claim idea machine. Activity young reflect cell federal when number answer. Science when study land itself reach."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
