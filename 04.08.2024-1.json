@@ -1,0 +1,25 @@
+{
+    "name": "Steve Holt",
+    "age": 19,
+    "address": {
+        "street": "Frey Ridges",
+        "city": "Brandiborough",
+        "state": "New Jersey",
+        "zip": "65051"
+    },
+    "contact": {
+        "phone": "971.555.8599",
+        "servicePhone": "800811878"
+    },
+    "birthday": "2006-06-01",
+    "ip": "218.253.14.228",
+    "foo": "bar",
+    "profile": {
+        "about": "What public vote almost our fill relate run. Wear project certain hour. Community walk central blue hot leave.\nWalk since best ever cold might option. Provide lose range sure young rock.",
+        "bio": "Campaign happen last reflect decision pull big. Sort why young impact. You many onto back necessary story."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
