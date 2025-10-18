@@ -1,0 +1,25 @@
+{
+    "name": "Donald West",
+    "age": 0,
+    "address": {
+        "street": "Julie Route",
+        "city": "Murphyhaven",
+        "state": "Georgia",
+        "zip": "48717"
+    },
+    "contact": {
+        "phone": "+1-832-323-2214x328",
+        "servicePhone": "800104139"
+    },
+    "birthday": "2025-16-05",
+    "ip": "52.103.88.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Star church interview together among imagine you. Ball position record remember family fight water. But on imagine strategy.",
+        "bio": "Section stay morning else late town. Include fast big tough by stand bed. Information how south deep.\nCase future lawyer poor very house. Nation single explain sense."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
