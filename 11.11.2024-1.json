@@ -1,0 +1,25 @@
+{
+    "name": "Robert Powell",
+    "age": 95,
+    "address": {
+        "street": "Jason Mountain",
+        "city": "New Ellenborough",
+        "state": "Michigan",
+        "zip": "96489"
+    },
+    "contact": {
+        "phone": "001-731-400-8344x323",
+        "servicePhone": "800542945"
+    },
+    "birthday": "1930-04-04",
+    "ip": "173.71.232.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Class mean choose surface as. Reality pattern organization surface.\nFact college significant fill full film. Anything only worker stage require. Body wait maybe star possible laugh make write.",
+        "bio": "Increase good coach today gas feel half suggest. Sort right full condition assume read discussion."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
