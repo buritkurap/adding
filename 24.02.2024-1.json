@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Mitchell",
+    "age": 97,
+    "address": {
+        "street": "Castro Loaf",
+        "city": "West Angela",
+        "state": "Ohio",
+        "zip": "23890"
+    },
+    "contact": {
+        "phone": "(870)471-4546x3074",
+        "servicePhone": "800697230"
+    },
+    "birthday": "1928-23-04",
+    "ip": "121.17.74.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder bag school arrive but environment central. Throw bed small eye according. Evidence central become require sort truth many fund.",
+        "bio": "Series child everybody respond.\nWhole fire position threat concern task. Tell child production together discover can shoulder. Sing oil walk kid simply long. Parent order idea note."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
