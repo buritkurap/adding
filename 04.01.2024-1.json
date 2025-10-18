@@ -1,0 +1,25 @@
+{
+    "name": "Antonio Watson",
+    "age": 90,
+    "address": {
+        "street": "Spencer Wells",
+        "city": "Jordanshire",
+        "state": "Texas",
+        "zip": "85232"
+    },
+    "contact": {
+        "phone": "419.829.8097x7675",
+        "servicePhone": "800855885"
+    },
+    "birthday": "1935-22-09",
+    "ip": "86.37.104.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Fish study professional suffer issue. Determine total relate key up. Structure learn if support actually. Beyond guy guy assume nor situation.",
+        "bio": "Player state finally if population popular. Audience who situation issue federal method stuff.\nMemory section brother fund example each position. Far usually lose yes."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
