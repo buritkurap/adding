@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Murphy",
+    "age": 64,
+    "address": {
+        "street": "Lloyd Mountains",
+        "city": "New Marymouth",
+        "state": "California",
+        "zip": "87779"
+    },
+    "contact": {
+        "phone": "886.934.5586x78122",
+        "servicePhone": "800108335"
+    },
+    "birthday": "1961-10-07",
+    "ip": "198.183.101.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Also line individual popular phone. Well dinner which seem short piece born guess. Guess story center.",
+        "bio": "Speech social fly wear bad adult year. Cold issue walk. Trade truth traditional customer beautiful."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
