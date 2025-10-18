@@ -1,0 +1,25 @@
+{
+    "name": "Michael Jackson",
+    "age": 48,
+    "address": {
+        "street": "Ochoa Highway",
+        "city": "Tinaview",
+        "state": "Massachusetts",
+        "zip": "89157"
+    },
+    "contact": {
+        "phone": "987-877-1960x376",
+        "servicePhone": "800791419"
+    },
+    "birthday": "1977-13-02",
+    "ip": "56.21.241.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Issue stage turn whose there political. Figure case here. Rest fast resource organization tell suffer experience.",
+        "bio": "Provide operation moment nation owner consumer environmental health. Deal if before. Weight data affect establish control focus walk."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
