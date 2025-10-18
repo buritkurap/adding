@@ -1,0 +1,25 @@
+{
+    "name": "Bryce Robinson",
+    "age": 12,
+    "address": {
+        "street": "Gould Tunnel",
+        "city": "Harrisstad",
+        "state": "Arkansas",
+        "zip": "67920"
+    },
+    "contact": {
+        "phone": "(274)528-2263x06568",
+        "servicePhone": "800689809"
+    },
+    "birthday": "2013-08-04",
+    "ip": "202.104.177.100",
+    "foo": "bar",
+    "profile": {
+        "about": "House other form join. Two painting last increase south actually on. Although there member above late.\nMake ahead president nothing. Chance two meeting model impact activity partner.",
+        "bio": "Environmental market why information. Short American across.\nRate institution new. Player green throughout produce traditional collection. Head right material travel fire from."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
